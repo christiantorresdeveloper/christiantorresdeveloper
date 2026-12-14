@@ -1,10 +1,10 @@
-## Hola, soy Christian 👋
+## Hola, soy Christian
 
 Desarrollador **Unity y C#** con experiencia en **realidad virtual**, y Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Disponible para trabajar **en remoto** con incorporación inmediata.
 
-- 🥽 Desarrollador **Unity VR y Team Leader** en **Educa360**: simulador de formación D.I.A.N.A. 4.0 (fibra óptica), equipo de 10 personas 100% en remoto, con sprints semanales.
-- 🧩 Formación DAM: Java, SQL, Android, interfaces, acceso a datos y ERP.
-- 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/christian-torres-brea-3a8178452) · christiantorresbrea@gmail.com
+- Desarrollo **Unity VR y Team Leader** en **Educa360**: simulador de formación D.I.A.N.A. 4.0 (fibra óptica), equipo de 10 personas 100% en remoto, con sprints semanales.
+- Formación DAM: Java, SQL, Android, interfaces, acceso a datos y ERP.
+- Contacto: [LinkedIn](https://www.linkedin.com/in/christian-torres-brea-3a8178452) · christiantorresbrea@gmail.com
 
 ### Tecnologías
 
